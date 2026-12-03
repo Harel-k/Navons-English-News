@@ -7,7 +7,7 @@ window.NAVON_ISSUES=[
   "issue": "Issue 1",
   "title": "Hanukkah Edition",
   "sentToParents": null,
-  "pdf": "issues/hanukkah-01/Navons_English_News_Hanukkah.pdf?v=958b179f05",
+  "pdf": "issues/hanukkah-01/Navons_English_News_Hanukkah.pdf?v=799391d2cb",
   "pages": [
    {
     "id": "cover",
@@ -31,7 +31,7 @@ window.NAVON_ISSUES=[
     "id": "noa-1",
     "title": "Why We Wanted to Start a Newspaper",
     "author": "Noa Batomiashvili",
-    "image": "issues/hanukkah-01/pages/04-noa-1.jpg?v=153cdaf9d8"
+    "image": "issues/hanukkah-01/pages/04-noa-1.jpg?v=e524c79ea8"
    },
    {
     "id": "noa-2",
