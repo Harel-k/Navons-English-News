@@ -7,13 +7,15 @@ window.NAVON_ISSUES=[
   "issue": "Issue 1",
   "title": "Hanukkah Edition",
   "sentToParents": null,
-  "pdf": "issues/hanukkah-01/Navons_English_News_Hanukkah.pdf?v=0348bc3848",
+  "pdf": "issues/hanukkah-01/Navons_English_News_Hanukkah.pdf?v=bb91e66fc7",
+  "words": "issues/hanukkah-01/words.json?v=0b03b7137c",
+  "glossary": "issues/hanukkah-01/glossary.json?v=8b2aa1743f",
   "pages": [
    {
     "id": "cover",
     "title": "Cover",
     "author": "Yitzhak Navon School | Hanukkah Edition",
-    "image": "issues/hanukkah-01/pages/01-cover.jpg?v=245c70ab2d"
+    "image": "issues/hanukkah-01/pages/01-cover.jpg?v=90a566359a"
    },
    {
     "id": "team",
@@ -64,28 +66,22 @@ window.NAVON_ISSUES=[
     "image": "issues/hanukkah-01/pages/09-gorilla.jpg?v=46584bb95a"
    },
    {
-    "id": "roblox",
-    "title": "Why Keep Roblox?",
-    "author": "Daniel Fyne",
-    "image": "issues/hanukkah-01/pages/10-roblox.jpg?v=102e5e4357"
-   },
-   {
     "id": "word-search",
     "title": "Word Search",
     "author": "Meshi Rachamim and Tamar Ugalev",
-    "image": "issues/hanukkah-01/pages/11-word-search.jpg?v=e662761d31"
+    "image": "issues/hanukkah-01/pages/10-word-search.jpg?v=c20282d56b"
    },
    {
     "id": "questionnaire-1",
     "title": "Hanukkah Questionnaire",
     "author": "Harel Katz and Daniel Fyne",
-    "image": "issues/hanukkah-01/pages/12-questionnaire-1.jpg?v=f19c0643f9"
+    "image": "issues/hanukkah-01/pages/11-questionnaire-1.jpg?v=15f975a73b"
    },
    {
     "id": "questionnaire-2",
     "title": "More Hanukkah Fun!",
     "author": "Harel Katz and Daniel Fyne",
-    "image": "issues/hanukkah-01/pages/13-questionnaire-2.jpg?v=5e57cb6409"
+    "image": "issues/hanukkah-01/pages/12-questionnaire-2.jpg?v=b80b1cb270"
    }
   ]
  }
