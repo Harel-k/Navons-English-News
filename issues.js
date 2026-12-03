@@ -7,7 +7,7 @@ window.NAVON_ISSUES=[
   "issue": "Issue 1",
   "title": "Hanukkah Edition",
   "sentToParents": null,
-  "pdf": "issues/hanukkah-01/Navons_English_News_Hanukkah.pdf?v=799391d2cb",
+  "pdf": "issues/hanukkah-01/Navons_English_News_Hanukkah.pdf?v=0348bc3848",
   "pages": [
    {
     "id": "cover",
