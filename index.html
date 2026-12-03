@@ -103,7 +103,7 @@ async function boot(){
   if(!paper){location.replace(location.pathname);return}
   issue=paper.pages.map(p=>({...p,url:p.image}));$('readerMain').hidden=false;$('readerActions').hidden=false;
   $('editionLabel').textContent=label(paper)+(paper.sentToParents?' \u2022 '+sentDate(paper):'');document.title=label(paper)+" | Navon's English News";
-  const download=document.querySelector('.download');download.href=paper.pdf;download.setAttribute('download',paper.pdf.split('/').pop());
+  const download=document.querySelector('.download');download.href=paper.pdf;download.setAttribute('download',paper.pdf.split('?')[0].split('/').pop());
   issue.forEach((item,n)=>{const b=document.createElement('button');b.type='button';const title=document.createElement('span');title.textContent=`${n+1}. ${item.title}`;const credit=document.createElement('small');credit.textContent=item.author;b.append(title,credit);b.onclick=()=>{contents(false);go(n,n>=page?1:-1)};$('contentsList').append(b)});
   page=align((Number(new URLSearchParams(location.hash.slice(1)).get('page'))||1)-1);render();
  }catch(error){$('pageCount').textContent='The newspaper could not load.';$('imageError').hidden=false;console.error(error.message)}
